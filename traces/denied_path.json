@@ -1,0 +1,9 @@
+{
+  "correlation_id": "corr-trace-002",
+  "tool": "prepare_refund",
+  "actor_id": "agent-002",
+  "decision": "denied",
+  "reason": "required scope or role missing",
+  "adapter_invocations": 0,
+  "terminal_status": "denied"
+}

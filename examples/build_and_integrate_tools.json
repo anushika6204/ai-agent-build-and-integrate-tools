@@ -1,0 +1,40 @@
+{
+  "description": "Synthetic fixture only; no real customer or payment data.",
+  "actors": [
+    {
+      "actor_id": "agent-001",
+      "role": "support_refund_preparer",
+      "scopes": [
+        "orders:read",
+        "refunds:prepare"
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "order_id": "O-100",
+      "owner_id": "agent-001",
+      "amount": 49.99,
+      "currency": "USD",
+      "status": "delivered",
+      "version": 1
+    }
+  ],
+  "flow": [
+    {
+      "tool": "search_orders",
+      "arguments": {
+        "order_id": "O-100"
+      }
+    },
+    {
+      "tool": "prepare_refund",
+      "arguments": {
+        "order_id": "O-100",
+        "amount": 49.99,
+        "reason": "item_not_received"
+      },
+      "idempotency_key": "idem-demo-001"
+    }
+  ]
+}

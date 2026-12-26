@@ -1,0 +1,29 @@
+{
+  "measurement_type": "deterministic local demonstration counters; not production benchmarks",
+  "normal_flow": {
+    "tool_calls": 2,
+    "steps": 2,
+    "estimated_cost_units": 3,
+    "retries": 0,
+    "plan_revisions": 0,
+    "terminal_statuses": [
+      "completed",
+      "prepared"
+    ]
+  },
+  "configured_caps": {
+    "max_tool_calls": 4,
+    "max_steps": 6,
+    "max_retries": 0,
+    "max_plan_revisions": 1,
+    "max_output_chars": 2000,
+    "max_estimated_cost_units": 4,
+    "max_elapsed_ms": 500,
+    "calls_per_actor": 5
+  },
+  "quality_notes": [
+    "The refund workflow ends in prepared, never completed.",
+    "Rejected/denied/budget-blocked test paths assert zero adapter invocations.",
+    "Latency is not presented as a performance benchmark."
+  ]
+}

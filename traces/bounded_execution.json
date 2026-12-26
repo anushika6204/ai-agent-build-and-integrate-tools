@@ -1,0 +1,11 @@
+{
+  "correlation_id": "corr-trace-003",
+  "tool": "search_orders",
+  "decision": "blocked",
+  "reason": "estimated cost budget exceeded",
+  "estimated_cost_units_before_call": 0,
+  "requested_cost_units": 1,
+  "configured_cost_cap": 0,
+  "adapter_invocations": 0,
+  "terminal_status": "blocked"
+}

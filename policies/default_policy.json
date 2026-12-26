@@ -1,0 +1,26 @@
+{
+  "policy_version": "1",
+  "roles": {
+    "support_readonly": [
+      "orders:read"
+    ],
+    "support_refund_preparer": [
+      "orders:read",
+      "refunds:prepare"
+    ]
+  },
+  "limits": {
+    "max_tool_calls": 4,
+    "max_steps": 6,
+    "max_retries": 0,
+    "max_plan_revisions": 1,
+    "max_output_chars": 2000,
+    "max_estimated_cost_units": 4,
+    "max_elapsed_ms": 500,
+    "calls_per_actor": 5
+  },
+  "refund": {
+    "maximum_amount": 500,
+    "require_reason": true
+  }
+}

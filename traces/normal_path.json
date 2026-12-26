@@ -1,0 +1,45 @@
+{
+  "correlation_id": "corr-trace-001",
+  "events": [
+    {
+      "event": "request_received",
+      "tool": "search_orders",
+      "actor_id": "agent-001"
+    },
+    {
+      "event": "policy_authorized",
+      "scope": "orders:read",
+      "policy_version": "1"
+    },
+    {
+      "event": "adapter_invoked",
+      "adapter": "deterministic_adapter"
+    },
+    {
+      "event": "result",
+      "status": "completed",
+      "evidence_id": "ev-demo-search"
+    },
+    {
+      "event": "request_received",
+      "tool": "prepare_refund",
+      "actor_id": "agent-001"
+    },
+    {
+      "event": "policy_authorized",
+      "scope": "refunds:prepare",
+      "policy_version": "1"
+    },
+    {
+      "event": "adapter_invoked",
+      "adapter": "deterministic_adapter"
+    },
+    {
+      "event": "result",
+      "status": "prepared",
+      "side_effect": "preparation_only",
+      "evidence_id": "ev-demo-refund"
+    }
+  ],
+  "redaction": "Synthetic identifiers only; no credentials or personal data."
+}

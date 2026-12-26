@@ -1,0 +1,2 @@
+Verified test run: 21 tests passed; exit code 0.
+Command: python -m pytest -q --tb=short
